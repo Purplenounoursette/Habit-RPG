@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Habit RPG</title>
+  <meta name="theme-color" content="#0b0820">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Habit RPG">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Silkscreen&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars"></div>
+  <header id="hud"></header>
+  <main id="view"></main>
+  <nav>
+    <button data-act="tab" data-tab="pont"><span>◈</span>Pont</button>
+    <button data-act="tab" data-tab="vio"><span>✦</span>Vio</button>
+    <button data-act="tab" data-tab="ship"><span>⬡</span>Vaisseau</button>
+    <button data-act="tab" data-tab="soute"><span>▣</span>Soute</button>
+    <button data-act="tab" data-tab="shop"><span>⌬</span>Comptoir</button>
+  </nav>
+  <div id="modal"></div>
+  <div id="levelup"></div>
+  <div id="toast"></div>
+  <script src="sprites.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
