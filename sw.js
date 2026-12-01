@@ -1,5 +1,5 @@
 // Service worker : l'appli marche hors ligne une fois ouverte une première fois.
-const CACHE = 'habit-rpg-v1';
+const CACHE = 'habit-rpg-v2';
 const SHELL = ['./', 'index.html', 'style.css', 'app.js', 'sprites.js', 'manifest.json', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-180.png'];
 
 self.addEventListener('install', e => {
